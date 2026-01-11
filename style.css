@@ -1,0 +1,23 @@
+body {
+    background: #0a0a0c;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'Consolas', monospace;
+}
+
+.main-frame {
+    border: 2px solid #333;
+    border-radius: 20px;
+    padding: 10px;
+    background: #111;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 1);
+}
+
+canvas {
+    display: block;
+    border-radius: 10px;
+}
